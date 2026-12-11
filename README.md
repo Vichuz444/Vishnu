@@ -116,8 +116,9 @@ I'm interested in opportunities where I can contribute to **Artificial Intellige
 
 ## 🌐 My Portfolio
 
-Explore my projects, technical skills, and AI/ML development work.
+Explore my personal portfolio to learn more about my technical skills, AI/ML projects, and development work.
 
-🔗 **Portfolio Website:** [View My Portfolio]([YOUR_PORTFOLIO_LINK_HERE](https://soft-queen-0ffb.vichuftz4447.workers.dev/))
+🚀 **[Visit My Portfolio Website](https://soft-queen-0ffb.vichuftz4447.workers.dev/)**
+
 
 ⭐ Thanks for visiting my GitHub profile!

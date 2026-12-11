@@ -1,48 +1,49 @@
 # 👋 Hi, I'm Vishnu M.
 
-### AI/ML Developer | Computer Vision | Python
+### 🚀 AI/ML Developer | Computer Vision | Python
 
-> Building practical AI and Computer Vision solutions for real-world automation and visual inspection applications.
+> Building practical AI and Computer Vision solutions for real-world automation, intelligent monitoring, and industrial visual inspection applications.
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an **AI/ML Developer** focused on building practical solutions using **Python, Machine Learning, Deep Learning, and Computer Vision**.
+I'm an **AI/ML Developer** focused on developing practical applications using **Python, Machine Learning, Deep Learning, and Computer Vision**.
 
-My work includes automated visual inspection, defect detection, label quality inspection, image processing, and data analysis.
+My project experience includes automated visual inspection, product defect detection, label quality inspection, CCTV-based face recognition, employee attendance monitoring, and data analysis.
 
 - 🔭 Working on **AI & Computer Vision applications**
 - 👁️ Interested in **Computer Vision and Industrial AI**
-- 🧠 Learning and improving my **Machine Learning & Deep Learning** skills
-- 🐍 Building applications using **Python**
-- 🎯 Interested in **AI/ML & Computer Vision opportunities**
+- 🧠 Continuously improving my **Machine Learning & Deep Learning** skills
+- 🐍 Developing applications using **Python**
+- 🎯 Interested in **AI/ML Engineer and Computer Vision opportunities**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming & Data
+### 💻 Programming & Data
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-### AI / Machine Learning
+### 🤖 AI / Machine Learning
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Neural%20Networks-blue)
 
-### Computer Vision
+### 👁️ Computer Vision
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Object%20Detection-blue)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-Image%20Processing-success)
 ![Roboflow](https://img.shields.io/badge/Roboflow-Dataset%20Management-purple)
+![Intel RealSense](https://img.shields.io/badge/Intel-RealSense-0071C5?style=flat&logo=intel&logoColor=white)
 
-### Tools
+### 🔧 Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -52,23 +53,25 @@ My work includes automated visual inspection, defect detection, label quality in
 
 ## 🚀 Featured Projects
 
-### 🔍 AI Product Defect Detection
+### 🔍 1. AI Product Defect Detection
 
 AI-powered Computer Vision system designed for automated product defect detection and quality inspection.
 
-**Technologies:** Python • OpenCV • YOLOv8 • Computer Vision • Roboflow
+**Technologies:** Python • OpenCV • YOLOv8 • Computer Vision
 
----
-
-### 🏷️ AI-Based Label Inspection & Quality Control System
+### 🏷️ 2. AI-Based Label Inspection & Quality Control System
 
 Real-time Computer Vision solution for automated label inspection, visual quality assessment, and PASS/FAIL decision support.
 
 **Technologies:** Python • OpenCV • Intel RealSense D455 • SSIM • Image Processing
 
----
+### 📹 3. CCTV-Based Employee Face Security Monitoring System
 
-### ⛽ Petrol Price Analysis
+AI-based employee face recognition and security monitoring solution designed to identify registered employees, automate attendance tracking, detect unknown individuals, and send security alerts.
+
+**Technologies:** Python • OpenCV • TensorFlow • NumPy • WhatsApp / Telegram Integration
+
+### ⛽ 4. Petrol Price Analysis
 
 Data analysis project focused on identifying petrol price trends and generating meaningful insights from historical data.
 
@@ -83,6 +86,7 @@ Data analysis project focused on identifying petrol price trends and generating 
 - 👁️ Computer Vision
 - 🔍 Object Detection
 - 🏭 Industrial AI & Automated Inspection
+- 📹 Intelligent Security Monitoring
 - 🐍 Python Development
 - 📊 Data Analysis
 
@@ -90,9 +94,9 @@ Data analysis project focused on identifying petrol price trends and generating 
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vichuz444&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vichuz444&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vichuz444&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vichuz444&layout=compact&theme=tokyonight)
 
 ---
 
@@ -102,10 +106,18 @@ Data analysis project focused on identifying petrol price trends and generating 
 
 📧 **Email:** [vichuftz4447@gmail.com](mailto:vichuftz4447@gmail.com)
 
-📱 **Phone:** +91 63790 70971
+💻 **GitHub:** [Vichuz444](https://github.com/Vichuz444)
 
 ---
 
 ### 💡 Open to AI/ML & Computer Vision Opportunities
 
-I'm interested in opportunities where I can contribute to **AI, Machine Learning, Computer Vision, Python development, and intelligent automation projects** while continuing to grow my technical expertise.
+I'm interested in opportunities where I can contribute to **Artificial Intelligence, Machine Learning, Computer Vision, Python development, and intelligent automation**, while continuously growing my technical expertise.
+
+## 🌐 My Portfolio
+
+Explore my projects, technical skills, and AI/ML development work.
+
+🔗 **Portfolio Website:** [View My Portfolio]([YOUR_PORTFOLIO_LINK_HERE](https://soft-queen-0ffb.vichuftz4447.workers.dev/))
+
+⭐ Thanks for visiting my GitHub profile!
